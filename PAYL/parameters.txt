@@ -1,0 +1,10 @@
+|Protocol:HTTP|
+|Threshold:770.00|
+|SmoothingFactor:0.30|
+|TruePositiveRate:99.27|
+|Distance:83.94|
+|Protocol:DNS|
+|Threshold:770.00|
+|SmoothingFactor:0.30|
+|TruePositiveRate:99.21|
+|Distance:720.00|

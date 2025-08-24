@@ -1,0 +1,11 @@
+| Protocol: HTTP |
+| Threshold: 870.00 |
+| SmoothingFactor: 0.30 |
+| TruePositiveRate: 99.29 |
+| Distance: 720.00 |
+
+| Protocol: DNS |
+| Threshold: 770.00 |
+| SmoothingFactor: 0.30 |
+| TruePositiveRate: 99.21 |
+| Distance: 720.00 |
